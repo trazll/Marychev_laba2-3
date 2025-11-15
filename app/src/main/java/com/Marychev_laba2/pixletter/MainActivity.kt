@@ -42,6 +42,7 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
+
 @Composable
 
 @Preview(showBackground = true)
